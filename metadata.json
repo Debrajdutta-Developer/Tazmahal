@@ -1,0 +1,6 @@
+{
+  "name": "Taj Mahal Trek",
+  "description": "360° panoramic virtual trek through the Taj Mahal with an AI-powered tour guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
